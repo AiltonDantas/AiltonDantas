@@ -42,7 +42,7 @@ Me chamo **Ailton Dantas**, sou estudante de **Análise e Desenvolvimento de Sis
 - 🔭 **Atuação:** Desenvolvimento Web Full-Stack (frontend e backend), com projetos reais para clientes.
 - 🎓 **Formação:** Análise e Desenvolvimento de Sistemas (ADS).
 - ⚙️ **Stack Principal:** Java | SQL | TypeScript | HTML | CSS | Git
-- 🚀 **Deploy:** Netlify (frontend) | Render (backend)
+- 🚀 **Deploy:** Vercel (frontend) | Render (backend)
 - 📫 **Contato:** assantosdantas@gmail.com
 
 ### 📊 Estatísticas
