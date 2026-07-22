@@ -1,53 +1,63 @@
-<h1 align="center">Olá, sou o Ailton Dantas 👋</h1>
-<h3 align="center">Estudante de Desenvolvimento de Software | Java · HTML · CSS · JavaScript</h3>
+# 👨‍💻 Ailton Dantas
 
-<br>
+**`Desenvolvedor Full-Stack`**
 
-<table align="center" width="100%">
-<tr>
-<td width="100%">
+Me chamo **Ailton Dantas**, sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)**. Sou apaixonado por tecnologia e focado em desenvolver **aplicações web full-stack**, transformando projetos reais de clientes em soluções funcionais e bem estruturadas — do frontend ao backend.
 
-### 📊 Estatísticas do GitHub
+[
 
-<img src="https://img.shields.io/github/followers/AiltonDantas?style=for-the-badge&color=0D1117&labelColor=0D1117&logoColor=58A6FF&label=SEGUIDORES"/>
-<img src="https://img.shields.io/github/stars/AiltonDantas?style=for-the-badge&color=0D1117&labelColor=0D1117&logoColor=58A6FF&label=ESTRELAS"/>
-<br><br>
-<img src="https://komarev.com/ghpvc/?username=AiltonDantas&style=for-the-badge&color=0D1117&label=VISUALIZA%C3%87%C3%95ES+DO+PERFIL"/>
+![Total de estrelas](https://custom-icon-badges.demolab.com/github/stars/AiltonDantas?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas)
 
-</td>
-</tr>
-</table>
+](https://github.com/AiltonDantas?tab=repositories&sort=stargazers)
+[
 
-<br>
+![Seguidores](https://custom-icon-badges.demolab.com/github/followers/AiltonDantas?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white)
 
-<table align="center" width="100%">
-<tr>
-<td width="100%">
+](https://github.com/AiltonDantas?tab=followers)
 
-### 🔵 Principais tecnologias
+---
 
-<img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=58A6FF"/>
-<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=58A6FF"/>
-<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=58A6FF"/>
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=58A6FF"/>
+### 🤖 Linguagens e Tecnologias
 
-</td>
-</tr>
-</table>
 
-<br>
 
-<div align="center">
+![Java](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg)
 
-### 🔗 Contato
+ 
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ailton-dantas-809697322)
-[![GitHub](https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF)](https://github.com/AiltonDantas)
+![SQL](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg)
 
-</div>
+ 
 
-<br>
+![TypeScript](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg)
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=100&section=footer"/>
-</div>
+ 
+
+![HTML5](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg)
+
+ 
+
+![CSS3](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg)
+
+
+
+---
+
+### 📊 Resumo Profissional & Foco
+
+- 🔭 **Atuação:** Desenvolvimento Web Full-Stack (frontend e backend), com projetos reais para clientes.
+- 🎓 **Formação:** Análise e Desenvolvimento de Sistemas (ADS).
+- ⚙️ **Stack Principal:** Java | SQL | TypeScript | HTML | CSS
+- 🚀 **Deploy:** Netlify (frontend) | Render (backend)
+- 📫 **Contato:** assantosdantas@gmail.com 
+
+### 📊 Estatísticas
+
+
+
+![Estatísticas do GitHub](https://github-readme-stats-fast.vercel.app/api?username=AiltonDantas&show_icons=true&theme=tokyonight&locale=pt-br)
+
+
+
+
+![Linguagens mais usadas](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=AiltonDantas&theme=tokyonight&layout=compact)
